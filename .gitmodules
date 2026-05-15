@@ -1,0 +1,13 @@
+[submodule "external/nanovg"]
+	path = external/nanovg
+    url = https://github.com/wjakob/nanovg
+[submodule "external/glfw"]
+	path = external/glfw
+    url = https://github.com/wjakob/glfw
+[submodule "external/eigen"]
+    path = external/eigen
+    url = https://github.com/eigenteam/eigen-git-mirror.git
+    shallow = true
+[submodule "external/pybind"]
+	path = external/pybind11
+    url = https://github.com/pybind/pybind11
