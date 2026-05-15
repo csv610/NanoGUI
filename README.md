@@ -1,4 +1,6 @@
-# NanoGUI
+# NanoGUI (Port)
+
+> **Note**: This repository is a port of the original [NanoGUI](https://github.com/wjakob/nanogui) library by Wenzel Jakob. It has been modified for specific project requirements while maintaining the core functionality and design principles of the original software.
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/wjakob/nanogui/master/include/nanogui/resources/logo.png" alt="NanoGUI Logo" width="200"/>
@@ -321,6 +323,16 @@ ctest
 - Use `clang-format` for formatting
 - Write descriptive commit messages
 - Include documentation for new features
+
+## Credits and Contributions
+
+This project is built upon the incredible work of the original NanoGUI contributors.
+
+*   **Original Author**: [Wenzel Jakob](https://github.com/wjakob)
+*   **Original Repository**: [wjakob/nanogui](https://github.com/wjakob/nanogui)
+*   **Port & Maintenance**: This version includes various fixes (e.g., build system corrections) and updates (e.g., C++20 support, dependency updates) to ensure compatibility with modern environments.
+
+We would like to thank all the contributors of the original project, as well as the authors of the integrated libraries (GLFW, NanoVG, Eigen, and pybind11).
 
 ---
 
